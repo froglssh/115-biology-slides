@@ -1,0 +1,8 @@
+.DS_Store
+*.pptx
+*.pdf
+deck_spec.json
+slide_jobs.json
+slide_run_state.json
+drafts/
+prompts/
